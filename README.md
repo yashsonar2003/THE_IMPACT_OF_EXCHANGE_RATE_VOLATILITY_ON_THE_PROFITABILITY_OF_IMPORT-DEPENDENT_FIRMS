@@ -28,7 +28,7 @@ This independent research and analytics portfolio project evaluates how **USD/IN
   
   - **Sectoral Divergence & Pass-Through (Objectives 3 & 4):** Sector sensitivity varies sharply ($F = 18.64, p < 0.001$) from **Aviation (-72 bps)** and **Oil Marketing (-61 bps; 2.0-quarter lag; 42.6% shock absorbed)** down to **Automobiles (-18 bps; 1.0-quarter lag; 81.1% shock absorbed via 18% export offset and 65% pass-through)**.
   
-  - **Hedging Proof (Objective 5):** During the high-volatility 2025-2026 shock regime, actively hedged firms ($\ge 50\%$ net exposure covered) restricted quarterly EBITDA margin volatility to **1.82% SD**, compared with **4.18% SD** among under-hedged peers ($< 50\%$)—a statistically significant **56.5% dispersion reduction** ($F = 5.27, p < 0.001$).
+  - **Hedging Proof (Objective 5):** During the high-volatility 2025-2026 shock regime, actively hedged firms ($\ge 50\%$ net exposure covered) restricted quarterly EBITDA margin volatility to **1.82% SD**, compared with **4.18% SD** among under-hedged peers ($< 50\%$) a statistically significant **56.5% dispersion reduction** ($F = 5.27, p < 0.001$).
   
   - **Stress-Test Liquidity Buffer (Objective 6):** Under a **+5% INR depreciation (₹97.27) + $95/bbl Brent** shock, the composite portfolio absorbs a protected EBITDA hit of **-₹2,135 Cr (-6.4%)** requiring **₹747 Cr** in working capital headroom (rising to **₹1,494 Cr** under a **+10% severe shock** at ₹101.90 and $108/bbl).
 
