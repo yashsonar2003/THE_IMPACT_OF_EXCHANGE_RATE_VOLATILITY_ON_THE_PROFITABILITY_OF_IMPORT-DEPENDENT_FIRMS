@@ -18,7 +18,7 @@ This independent research and analytics portfolio project evaluates how **USD/IN
 
 - **Empirical Sample:** 30 NSE-listed import-dependent non-financial firms across **5 sectors** (Oil Marketing & Refining, Aviation, Automobiles, Electronics & Consumer Durables, and Chemicals, Paints & Tyres), anchored by **6 audited flagship corporate benchmarks**: **Indian Oil Corporation (IOC)**, **Bharat Petroleum (BPCL)**, **InterGlobe Aviation (IndiGo)**, **Maruti Suzuki India**, **Dixon Technologies**, and **Asian Paints**.
 
-- **Observation Window:** 13 analytical reporting milestones spanning **FY2022 Q4 (₹75.80)** through the **Managed Stability regime (2023-2024: ₹82.25–₹83.85)**, the **December 2025 ₹90 breach (₹90.15)**, the **May 2026 dual currency-and-oil shock (₹96.77, Brent $105.32/bbl)**, and the **December 2026 rebound (₹92.64, Brent $82/bbl)**.
+- **Observation Window:** 13 analytical reporting milestones spanning **FY2022 Q4 (₹75.80)** through the **Managed Stability regime (2023-2024: ₹82.25-₹83.85)**, the **December 2025 ₹90 breach (₹90.15)**, the **May 2026 dual currency-and-oil shock (₹96.77, Brent $105.32/bbl)**, and the **December 2026 rebound (₹92.64, Brent $82/bbl)**.
   
 - **Key Quantitative Findings:**
   
@@ -40,7 +40,7 @@ Despite routine references to foreign exchange headwinds in corporate earnings c
 
 1. **Main Objective 1: Quantify the Statistical FX-Profitability Relationship**
 
-   **Sub-Objective 1:** Measure short-run and medium-run USD/INR exchange rate volatility using rolling standard deviation and GARCH(1,1) conditional variance across distinct market regimes (2022–2026).
+   **Sub-Objective 1:** Measure short-run and medium-run USD/INR exchange rate volatility using rolling standard deviation and GARCH(1,1) conditional variance across distinct market regimes (2022-2026).
    
    **Sub-Objective 2:** Estimate the elasticity of Gross Margin, EBITDA Margin, Net Profit Margin, and ROA to currency depreciation and volatility via Fixed-Effects panel regression controlling for Brent crude, firm size, and leverage.
 
@@ -92,6 +92,7 @@ All four deliverables share a **100% synchronized single source of truth** and a
 ---
 
 # Data Sources & Financial Standards:
+
 - Reserve Bank of India (RBI) Reference Rates
 - Global Brent Crude Spot Series
 - Audited NSE/BSE Corporate Annual Reports (Ind AS 21, Ind AS 107, Ind AS 109, and Ind AS 116 disclosures).
